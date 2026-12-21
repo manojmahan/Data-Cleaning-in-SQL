@@ -1,0 +1,14 @@
+
+# Security: never commit secrets / signing material
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+keystore.properties
+id_rsa*
+id_ed25519*
+credentials.json
+service-account*.json
+.streamlit/secrets.toml
